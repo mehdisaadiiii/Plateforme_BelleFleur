@@ -1,0 +1,15 @@
+# Build
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio
+.vs/
+*.csproj.user
+
+# NuGet (restaurer avec nuget restore)
+packages/
+
+# macOS
+.DS_Store
